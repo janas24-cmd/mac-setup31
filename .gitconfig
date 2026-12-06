@@ -1,0 +1,6 @@
+[user]
+	name = Jana Said
+	email = janas24-cmd@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
